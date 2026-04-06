@@ -1,0 +1,4 @@
+ollama
+duckduckgo-search
+python-dotenv
+pandas
